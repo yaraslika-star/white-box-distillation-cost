@@ -1,0 +1,169 @@
+23:02:45 preset L3: jobs ['kd_rkl'], seed 10, epochs 20, on cuda (Tesla T4)
+23:03:11 data: train 11435 (11435 kept), dev 300, dolly_test 500, selfinst 242
+23:03:49 ========== kd_rkl ==========
+23:03:53 [train] kd_rkl: 11435 examples, micro 4 x accum 8, 7160 steps, loss 0.5 CE + 0.5 rkl
+23:05:45   kd_rkl ep1 step 50/358 lm 3.381 kd 8.5345
+23:07:43   kd_rkl ep1 step 100/358 lm 3.316 kd 8.2355
+23:09:35   kd_rkl ep1 step 150/358 lm 3.301 kd 8.1487
+23:11:30   kd_rkl ep1 step 200/358 lm 3.269 kd 8.0273
+23:13:27   kd_rkl ep1 step 250/358 lm 3.257 kd 7.9725
+23:15:27   kd_rkl ep1 step 300/358 lm 3.259 kd 7.9465
+23:17:25   kd_rkl ep1 step 350/358 lm 3.247 kd 7.9067
+23:18:16 [train] kd_rkl epoch 1: 13.8 min, val R-L 22.48
+23:20:18   kd_rkl ep2 step 50/358 lm 2.714 kd 6.5389
+23:22:13   kd_rkl ep2 step 100/358 lm 2.747 kd 6.6366
+23:24:09   kd_rkl ep2 step 150/358 lm 2.774 kd 6.6928
+23:26:01   kd_rkl ep2 step 200/358 lm 2.774 kd 6.7099
+23:28:01   kd_rkl ep2 step 250/358 lm 2.776 kd 6.7074
+23:30:00   kd_rkl ep2 step 300/358 lm 2.788 kd 6.7269
+23:31:53   kd_rkl ep2 step 350/358 lm 2.806 kd 6.7702
+23:32:43 [train] kd_rkl epoch 2: 13.9 min, val R-L 25.59
+23:34:44   kd_rkl ep3 step 50/358 lm 2.433 kd 5.8503
+23:36:41   kd_rkl ep3 step 100/358 lm 2.442 kd 5.8826
+23:38:35   kd_rkl ep3 step 150/358 lm 2.440 kd 5.8847
+23:40:28   kd_rkl ep3 step 200/358 lm 2.446 kd 5.9115
+23:42:25   kd_rkl ep3 step 250/358 lm 2.456 kd 5.9210
+23:44:18   kd_rkl ep3 step 300/358 lm 2.470 kd 5.9592
+23:46:18   kd_rkl ep3 step 350/358 lm 2.485 kd 5.9852
+23:47:08 [train] kd_rkl epoch 3: 13.9 min, val R-L 25.91
+23:49:01   kd_rkl ep4 step 50/358 lm 2.147 kd 5.1885
+23:50:52   kd_rkl ep4 step 100/358 lm 2.117 kd 5.1261
+23:52:53   kd_rkl ep4 step 150/358 lm 2.162 kd 5.2002
+23:54:50   kd_rkl ep4 step 200/358 lm 2.182 kd 5.2509
+23:56:49   kd_rkl ep4 step 250/358 lm 2.207 kd 5.3029
+23:58:53   kd_rkl ep4 step 300/358 lm 2.228 kd 5.3413
+00:00:45   kd_rkl ep4 step 350/358 lm 2.222 kd 5.3368
+00:01:33 [train] kd_rkl epoch 4: 13.9 min, val R-L 24.99
+00:03:33   kd_rkl ep5 step 50/358 lm 1.974 kd 4.7093
+00:05:27   kd_rkl ep5 step 100/358 lm 1.946 kd 4.6593
+00:07:20   kd_rkl ep5 step 150/358 lm 1.941 kd 4.6454
+00:09:22   kd_rkl ep5 step 200/358 lm 1.952 kd 4.6642
+00:11:21   kd_rkl ep5 step 250/358 lm 1.970 kd 4.7028
+00:13:12   kd_rkl ep5 step 300/358 lm 1.969 kd 4.7078
+00:15:09   kd_rkl ep5 step 350/358 lm 1.981 kd 4.7368
+00:16:00 [train] kd_rkl epoch 5: 13.9 min, val R-L 26.47
+00:17:55   kd_rkl ep6 step 50/358 lm 1.702 kd 4.0228
+00:19:57   kd_rkl ep6 step 100/358 lm 1.757 kd 4.1365
+00:21:57   kd_rkl ep6 step 150/358 lm 1.764 kd 4.1535
+00:23:46   kd_rkl ep6 step 200/358 lm 1.754 kd 4.1504
+00:25:41   kd_rkl ep6 step 250/358 lm 1.761 kd 4.1630
+00:27:37   kd_rkl ep6 step 300/358 lm 1.771 kd 4.1942
+00:29:38   kd_rkl ep6 step 350/358 lm 1.778 kd 4.2119
+00:30:26 [train] kd_rkl epoch 6: 13.9 min, val R-L 26.57
+00:32:22   kd_rkl ep7 step 50/358 lm 1.513 kd 3.5740
+00:34:16   kd_rkl ep7 step 100/358 lm 1.548 kd 3.6475
+00:36:12   kd_rkl ep7 step 150/358 lm 1.558 kd 3.6759
+00:38:07   kd_rkl ep7 step 200/358 lm 1.558 kd 3.6773
+00:40:06   kd_rkl ep7 step 250/358 lm 1.570 kd 3.6993
+00:42:03   kd_rkl ep7 step 300/358 lm 1.568 kd 3.6978
+00:44:02   kd_rkl ep7 step 350/358 lm 1.581 kd 3.7233
+00:44:51 [train] kd_rkl epoch 7: 13.9 min, val R-L 26.91
+00:46:47   kd_rkl ep8 step 50/358 lm 1.344 kd 3.1707
+00:48:42   kd_rkl ep8 step 100/358 lm 1.369 kd 3.2179
+00:50:44   kd_rkl ep8 step 150/358 lm 1.394 kd 3.2509
+00:52:37   kd_rkl ep8 step 200/358 lm 1.388 kd 3.2466
+00:54:33   kd_rkl ep8 step 250/358 lm 1.389 kd 3.2516
+00:56:27   kd_rkl ep8 step 300/358 lm 1.402 kd 3.2809
+00:58:30   kd_rkl ep8 step 350/358 lm 1.421 kd 3.3155
+00:59:18 [train] kd_rkl epoch 8: 13.9 min, val R-L 26.55
+01:01:08   kd_rkl ep9 step 50/358 lm 1.199 kd 2.8010
+01:03:03   kd_rkl ep9 step 100/358 lm 1.221 kd 2.8480
+01:05:01   kd_rkl ep9 step 150/358 lm 1.234 kd 2.8706
+01:06:59   kd_rkl ep9 step 200/358 lm 1.252 kd 2.9087
+01:08:58   kd_rkl ep9 step 250/358 lm 1.257 kd 2.9162
+01:10:55   kd_rkl ep9 step 300/358 lm 1.251 kd 2.9000
+01:12:52   kd_rkl ep9 step 350/358 lm 1.257 kd 2.9195
+01:13:42 [train] kd_rkl epoch 9: 13.9 min, val R-L 25.74
+01:15:38   kd_rkl ep10 step 50/358 lm 1.096 kd 2.5377
+01:17:40   kd_rkl ep10 step 100/358 lm 1.129 kd 2.5918
+01:19:33   kd_rkl ep10 step 150/358 lm 1.107 kd 2.5587
+01:21:29   kd_rkl ep10 step 200/358 lm 1.114 kd 2.5695
+01:23:26   kd_rkl ep10 step 250/358 lm 1.114 kd 2.5719
+01:25:19   kd_rkl ep10 step 300/358 lm 1.111 kd 2.5674
+01:27:18   kd_rkl ep10 step 350/358 lm 1.120 kd 2.5813
+01:28:04 [train] kd_rkl epoch 10: 13.9 min, val R-L 27.64
+01:29:57   kd_rkl ep11 step 50/358 lm 0.938 kd 2.1648
+01:31:54   kd_rkl ep11 step 100/358 lm 0.987 kd 2.2603
+01:33:53   kd_rkl ep11 step 150/358 lm 0.991 kd 2.2629
+01:35:54   kd_rkl ep11 step 200/358 lm 1.015 kd 2.3108
+01:37:51   kd_rkl ep11 step 250/358 lm 1.008 kd 2.2933
+01:39:50   kd_rkl ep11 step 300/358 lm 1.009 kd 2.2961
+01:41:42   kd_rkl ep11 step 350/358 lm 1.006 kd 2.2925
+01:42:27 [train] kd_rkl epoch 11: 13.9 min, val R-L 27.52
+01:44:23   kd_rkl ep12 step 50/358 lm 0.864 kd 1.9785
+01:46:18   kd_rkl ep12 step 100/358 lm 0.864 kd 1.9557
+01:48:14   kd_rkl ep12 step 150/358 lm 0.875 kd 1.9919
+01:50:12   kd_rkl ep12 step 200/358 lm 0.888 kd 2.0148
+01:52:03   kd_rkl ep12 step 250/358 lm 0.882 kd 2.0048
+01:54:02   kd_rkl ep12 step 300/358 lm 0.888 kd 2.0139
+01:56:00   kd_rkl ep12 step 350/358 lm 0.894 kd 2.0269
+01:56:49 [train] kd_rkl epoch 12: 13.9 min, val R-L 26.71
+01:58:47   kd_rkl ep13 step 50/358 lm 0.795 kd 1.7797
+02:00:47   kd_rkl ep13 step 100/358 lm 0.797 kd 1.7816
+02:02:44   kd_rkl ep13 step 150/358 lm 0.804 kd 1.8049
+02:04:38   kd_rkl ep13 step 200/358 lm 0.797 kd 1.7949
+02:06:33   kd_rkl ep13 step 250/358 lm 0.802 kd 1.8033
+02:08:30   kd_rkl ep13 step 300/358 lm 0.798 kd 1.7969
+02:10:27   kd_rkl ep13 step 350/358 lm 0.803 kd 1.8064
+02:11:12 [train] kd_rkl epoch 13: 13.9 min, val R-L 27.32
+02:13:10   kd_rkl ep14 step 50/358 lm 0.723 kd 1.6341
+02:15:07   kd_rkl ep14 step 100/358 lm 0.704 kd 1.5797
+02:17:03   kd_rkl ep14 step 150/358 lm 0.711 kd 1.5953
+02:19:02   kd_rkl ep14 step 200/358 lm 0.717 kd 1.5988
+02:21:02   kd_rkl ep14 step 250/358 lm 0.728 kd 1.6226
+02:22:54   kd_rkl ep14 step 300/358 lm 0.724 kd 1.6161
+02:24:47   kd_rkl ep14 step 350/358 lm 0.719 kd 1.6061
+02:25:34 [train] kd_rkl epoch 14: 13.9 min, val R-L 27.48
+02:27:26   kd_rkl ep15 step 50/358 lm 0.614 kd 1.3893
+02:29:24   kd_rkl ep15 step 100/358 lm 0.636 kd 1.4261
+02:31:24   kd_rkl ep15 step 150/358 lm 0.648 kd 1.4440
+02:33:24   kd_rkl ep15 step 200/358 lm 0.657 kd 1.4611
+02:35:18   kd_rkl ep15 step 250/358 lm 0.651 kd 1.4506
+02:37:12   kd_rkl ep15 step 300/358 lm 0.650 kd 1.4476
+02:39:11   kd_rkl ep15 step 350/358 lm 0.657 kd 1.4608
+02:39:55 [train] kd_rkl epoch 15: 13.9 min, val R-L 27.34
+02:41:56   kd_rkl ep16 step 50/358 lm 0.642 kd 1.4099
+02:43:49   kd_rkl ep16 step 100/358 lm 0.606 kd 1.3286
+02:45:42   kd_rkl ep16 step 150/358 lm 0.590 kd 1.3057
+02:47:32   kd_rkl ep16 step 200/358 lm 0.582 kd 1.2929
+02:49:29   kd_rkl ep16 step 250/358 lm 0.589 kd 1.3051
+02:51:30   kd_rkl ep16 step 300/358 lm 0.601 kd 1.3287
+02:53:30   kd_rkl ep16 step 350/358 lm 0.608 kd 1.3418
+02:54:17 [train] kd_rkl epoch 16: 13.9 min, val R-L 27.07
+02:56:12   kd_rkl ep17 step 50/358 lm 0.567 kd 1.2478
+02:58:12   kd_rkl ep17 step 100/358 lm 0.571 kd 1.2439
+03:00:03   kd_rkl ep17 step 150/358 lm 0.560 kd 1.2305
+03:01:53   kd_rkl ep17 step 200/358 lm 0.545 kd 1.2043
+03:03:50   kd_rkl ep17 step 250/358 lm 0.553 kd 1.2204
+03:05:52   kd_rkl ep17 step 300/358 lm 0.564 kd 1.2407
+03:07:53   kd_rkl ep17 step 350/358 lm 0.573 kd 1.2591
+03:08:32 [train] kd_rkl epoch 17: 13.9 min, val R-L 28.50
+03:10:32   kd_rkl ep18 step 50/358 lm 0.583 kd 1.2609
+03:12:27   kd_rkl ep18 step 100/358 lm 0.565 kd 1.2367
+03:14:30   kd_rkl ep18 step 150/358 lm 0.578 kd 1.2649
+03:16:21   kd_rkl ep18 step 200/358 lm 0.555 kd 1.2193
+03:18:21   kd_rkl ep18 step 250/358 lm 0.562 kd 1.2294
+03:20:16   kd_rkl ep18 step 300/358 lm 0.555 kd 1.2184
+03:22:09   kd_rkl ep18 step 350/358 lm 0.548 kd 1.2041
+03:22:56 [train] kd_rkl epoch 18: 13.9 min, val R-L 27.85
+03:24:53   kd_rkl ep19 step 50/358 lm 0.541 kd 1.1810
+03:26:49   kd_rkl ep19 step 100/358 lm 0.539 kd 1.1774
+03:28:46   kd_rkl ep19 step 150/358 lm 0.540 kd 1.1809
+03:30:46   kd_rkl ep19 step 200/358 lm 0.546 kd 1.1860
+03:32:42   kd_rkl ep19 step 250/358 lm 0.539 kd 1.1744
+03:34:33   kd_rkl ep19 step 300/358 lm 0.532 kd 1.1654
+03:36:34   kd_rkl ep19 step 350/358 lm 0.538 kd 1.1752
+03:37:18 [train] kd_rkl epoch 19: 13.9 min, val R-L 27.90
+03:39:19   kd_rkl ep20 step 50/358 lm 0.558 kd 1.2181
+03:41:10   kd_rkl ep20 step 100/358 lm 0.524 kd 1.1510
+03:43:06   kd_rkl ep20 step 150/358 lm 0.526 kd 1.1491
+03:45:03   kd_rkl ep20 step 200/358 lm 0.527 kd 1.1480
+03:47:01   kd_rkl ep20 step 250/358 lm 0.529 kd 1.1581
+03:48:51   kd_rkl ep20 step 300/358 lm 0.522 kd 1.1442
+03:50:54   kd_rkl ep20 step 350/358 lm 0.533 kd 1.1623
+03:51:41 [train] kd_rkl epoch 20: 13.9 min, val R-L 28.15
+03:53:05 [eval] kd_rkl dolly_test: greedy R-L 25.68, sampled R-L 24.83
+03:53:56 [eval] kd_rkl selfinst: greedy R-L 12.28, sampled R-L 10.97
+03:54:03 [eval] kd_rkl entropy on Dolly test answers: {'entropy_nats': 0.9523, 'top1_prob': 0.7485, 'tokens': 42990}
+03:54:03 [saved] /kaggle/working/outputs/L3/results_L3.json
+03:54:03 done.

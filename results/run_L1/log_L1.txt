@@ -1,0 +1,336 @@
+07:30:35 preset L1: jobs ['sft', 'seqkd'], seed 10, epochs 20, on cuda (Tesla T4)
+07:30:58 data: train 11435 (11435 kept), dev 300, dolly_test 500, selfinst 242
+07:30:58 ========== sft ==========
+07:31:06 [train] sft: 11435 examples, micro 8 x accum 4, 7160 steps, loss CE
+07:31:35   sft ep1 step 50/358 lm 3.080
+07:32:03   sft ep1 step 100/358 lm 3.041
+07:32:31   sft ep1 step 150/358 lm 3.033
+07:32:58   sft ep1 step 200/358 lm 3.021
+07:33:29   sft ep1 step 250/358 lm 3.004
+07:33:58   sft ep1 step 300/358 lm 2.991
+07:34:25   sft ep1 step 350/358 lm 2.989
+07:35:05 [train] sft epoch 1: 3.4 min, val R-L 22.47
+07:35:34   sft ep2 step 50/358 lm 2.211
+07:36:04   sft ep2 step 100/358 lm 2.230
+07:36:33   sft ep2 step 150/358 lm 2.256
+07:37:01   sft ep2 step 200/358 lm 2.254
+07:37:31   sft ep2 step 250/358 lm 2.272
+07:37:59   sft ep2 step 300/358 lm 2.279
+07:38:28   sft ep2 step 350/358 lm 2.296
+07:39:04 [train] sft epoch 2: 3.5 min, val R-L 24.09
+07:39:32   sft ep3 step 50/358 lm 1.634
+07:40:01   sft ep3 step 100/358 lm 1.663
+07:40:29   sft ep3 step 150/358 lm 1.699
+07:40:58   sft ep3 step 200/358 lm 1.719
+07:41:29   sft ep3 step 250/358 lm 1.753
+07:41:59   sft ep3 step 300/358 lm 1.769
+07:42:30   sft ep3 step 350/358 lm 1.798
+07:43:07 [train] sft epoch 3: 3.5 min, val R-L 23.40
+07:43:38   sft ep4 step 50/358 lm 1.423
+07:44:07   sft ep4 step 100/358 lm 1.386
+07:44:36   sft ep4 step 150/358 lm 1.378
+07:45:06   sft ep4 step 200/358 lm 1.391
+07:45:35   sft ep4 step 250/358 lm 1.401
+07:46:03   sft ep4 step 300/358 lm 1.406
+07:46:31   sft ep4 step 350/358 lm 1.423
+07:47:08 [train] sft epoch 4: 3.5 min, val R-L 23.80
+07:47:38   sft ep5 step 50/358 lm 1.087
+07:48:06   sft ep5 step 100/358 lm 1.083
+07:48:36   sft ep5 step 150/358 lm 1.097
+07:49:05   sft ep5 step 200/358 lm 1.104
+07:49:34   sft ep5 step 250/358 lm 1.111
+07:50:03   sft ep5 step 300/358 lm 1.131
+07:50:32   sft ep5 step 350/358 lm 1.135
+07:51:09 [train] sft epoch 5: 3.5 min, val R-L 24.03
+07:51:39   sft ep6 step 50/358 lm 0.910
+07:52:08   sft ep6 step 100/358 lm 0.891
+07:52:37   sft ep6 step 150/358 lm 0.888
+07:53:05   sft ep6 step 200/358 lm 0.891
+07:53:34   sft ep6 step 250/358 lm 0.896
+07:54:04   sft ep6 step 300/358 lm 0.909
+07:54:33   sft ep6 step 350/358 lm 0.910
+07:55:09 [train] sft epoch 6: 3.5 min, val R-L 23.62
+07:55:38   sft ep7 step 50/358 lm 0.711
+07:56:07   sft ep7 step 100/358 lm 0.708
+07:56:37   sft ep7 step 150/358 lm 0.713
+07:57:06   sft ep7 step 200/358 lm 0.715
+07:57:35   sft ep7 step 250/358 lm 0.723
+07:58:03   sft ep7 step 300/358 lm 0.721
+07:58:32   sft ep7 step 350/358 lm 0.729
+07:59:08 [train] sft epoch 7: 3.5 min, val R-L 24.84
+07:59:39   sft ep8 step 50/358 lm 0.589
+08:00:08   sft ep8 step 100/358 lm 0.582
+08:00:37   sft ep8 step 150/358 lm 0.569
+08:01:06   sft ep8 step 200/358 lm 0.569
+08:01:34   sft ep8 step 250/358 lm 0.569
+08:02:03   sft ep8 step 300/358 lm 0.569
+08:02:33   sft ep8 step 350/358 lm 0.580
+08:03:10 [train] sft epoch 8: 3.5 min, val R-L 24.66
+08:03:38   sft ep9 step 50/358 lm 0.428
+08:04:09   sft ep9 step 100/358 lm 0.461
+08:04:39   sft ep9 step 150/358 lm 0.470
+08:05:08   sft ep9 step 200/358 lm 0.461
+08:05:36   sft ep9 step 250/358 lm 0.455
+08:06:03   sft ep9 step 300/358 lm 0.449
+08:06:33   sft ep9 step 350/358 lm 0.454
+08:07:10 [train] sft epoch 9: 3.5 min, val R-L 25.80
+08:07:41   sft ep10 step 50/358 lm 0.375
+08:08:11   sft ep10 step 100/358 lm 0.361
+08:08:39   sft ep10 step 150/358 lm 0.358
+08:09:09   sft ep10 step 200/358 lm 0.360
+08:09:38   sft ep10 step 250/358 lm 0.361
+08:10:08   sft ep10 step 300/358 lm 0.364
+08:10:34   sft ep10 step 350/358 lm 0.355
+08:11:09 [train] sft epoch 10: 3.5 min, val R-L 25.41
+08:11:37   sft ep11 step 50/358 lm 0.231
+08:12:07   sft ep11 step 100/358 lm 0.269
+08:12:36   sft ep11 step 150/358 lm 0.270
+08:13:04   sft ep11 step 200/358 lm 0.269
+08:13:36   sft ep11 step 250/358 lm 0.287
+08:14:05   sft ep11 step 300/358 lm 0.283
+08:14:33   sft ep11 step 350/358 lm 0.282
+08:15:09 [train] sft epoch 11: 3.5 min, val R-L 25.84
+08:15:38   sft ep12 step 50/358 lm 0.194
+08:16:08   sft ep12 step 100/358 lm 0.222
+08:16:36   sft ep12 step 150/358 lm 0.217
+08:17:05   sft ep12 step 200/358 lm 0.217
+08:17:33   sft ep12 step 250/358 lm 0.221
+08:18:03   sft ep12 step 300/358 lm 0.223
+08:18:33   sft ep12 step 350/358 lm 0.224
+08:19:08 [train] sft epoch 12: 3.5 min, val R-L 25.52
+08:19:37   sft ep13 step 50/358 lm 0.188
+08:20:08   sft ep13 step 100/358 lm 0.199
+08:20:38   sft ep13 step 150/358 lm 0.197
+08:21:07   sft ep13 step 200/358 lm 0.194
+08:21:35   sft ep13 step 250/358 lm 0.187
+08:22:04   sft ep13 step 300/358 lm 0.187
+08:22:33   sft ep13 step 350/358 lm 0.186
+08:23:03 [train] sft epoch 13: 3.5 min, val R-L 25.70
+08:23:33   sft ep14 step 50/358 lm 0.173
+08:24:03   sft ep14 step 100/358 lm 0.168
+08:24:31   sft ep14 step 150/358 lm 0.158
+08:25:00   sft ep14 step 200/358 lm 0.160
+08:25:30   sft ep14 step 250/358 lm 0.160
+08:25:58   sft ep14 step 300/358 lm 0.158
+08:26:27   sft ep14 step 350/358 lm 0.156
+08:26:59 [train] sft epoch 14: 3.5 min, val R-L 26.17
+08:27:29   sft ep15 step 50/358 lm 0.148
+08:27:58   sft ep15 step 100/358 lm 0.131
+08:28:26   sft ep15 step 150/358 lm 0.128
+08:28:55   sft ep15 step 200/358 lm 0.129
+08:29:25   sft ep15 step 250/358 lm 0.128
+08:29:55   sft ep15 step 300/358 lm 0.133
+08:30:24   sft ep15 step 350/358 lm 0.135
+08:30:55 [train] sft epoch 15: 3.5 min, val R-L 26.45
+08:31:25   sft ep16 step 50/358 lm 0.121
+08:31:54   sft ep16 step 100/358 lm 0.121
+08:32:22   sft ep16 step 150/358 lm 0.118
+08:32:52   sft ep16 step 200/358 lm 0.121
+08:33:22   sft ep16 step 250/358 lm 0.123
+08:33:50   sft ep16 step 300/358 lm 0.121
+08:34:18   sft ep16 step 350/358 lm 0.118
+08:34:49 [train] sft epoch 16: 3.5 min, val R-L 26.51
+08:35:19   sft ep17 step 50/358 lm 0.107
+08:35:49   sft ep17 step 100/358 lm 0.116
+08:36:16   sft ep17 step 150/358 lm 0.107
+08:36:45   sft ep17 step 200/358 lm 0.106
+08:37:14   sft ep17 step 250/358 lm 0.107
+08:37:42   sft ep17 step 300/358 lm 0.105
+08:38:12   sft ep17 step 350/358 lm 0.106
+08:38:47 [train] sft epoch 17: 3.5 min, val R-L 27.06
+08:39:16   sft ep18 step 50/358 lm 0.104
+08:39:45   sft ep18 step 100/358 lm 0.100
+08:40:15   sft ep18 step 150/358 lm 0.107
+08:40:43   sft ep18 step 200/358 lm 0.099
+08:41:12   sft ep18 step 250/358 lm 0.101
+08:41:41   sft ep18 step 300/358 lm 0.097
+08:42:11   sft ep18 step 350/358 lm 0.099
+08:42:44 [train] sft epoch 18: 3.5 min, val R-L 26.73
+08:43:14   sft ep19 step 50/358 lm 0.102
+08:43:41   sft ep19 step 100/358 lm 0.088
+08:44:09   sft ep19 step 150/358 lm 0.091
+08:44:39   sft ep19 step 200/358 lm 0.093
+08:45:08   sft ep19 step 250/358 lm 0.094
+08:45:39   sft ep19 step 300/358 lm 0.097
+08:46:10   sft ep19 step 350/358 lm 0.098
+08:46:42 [train] sft epoch 19: 3.5 min, val R-L 27.02
+08:47:09   sft ep20 step 50/358 lm 0.066
+08:47:37   sft ep20 step 100/358 lm 0.071
+08:48:09   sft ep20 step 150/358 lm 0.094
+08:48:38   sft ep20 step 200/358 lm 0.095
+08:49:08   sft ep20 step 250/358 lm 0.094
+08:49:38   sft ep20 step 300/358 lm 0.096
+08:50:06   sft ep20 step 350/358 lm 0.095
+08:50:40 [train] sft epoch 20: 3.5 min, val R-L 27.25
+08:52:15 [eval] sft dolly_test: greedy R-L 25.60, sampled R-L 23.71
+08:53:03 [eval] sft selfinst: greedy R-L 11.26, sampled R-L 10.07
+08:53:09 [eval] sft entropy on Dolly test answers: {'entropy_nats': 0.8705, 'top1_prob': 0.7514, 'tokens': 42990}
+08:53:10 [saved] /kaggle/working/outputs/L1/results_L1.json
+08:53:10 ========== seqkd ==========
+08:53:10 [seqkd] reusing 11435 teacher answers from /kaggle/input/datasets/yaraslika/seqkd-teacher-answers/seqkd_teacher_answers.jsonl (original generation 6757.3s)
+08:53:17 [train] seqkd: 11435 examples, micro 8 x accum 4, 7160 steps, loss CE
+08:53:45   seqkd ep1 step 50/358 lm 3.080
+08:54:15   seqkd ep1 step 100/358 lm 3.048
+08:54:43   seqkd ep1 step 150/358 lm 3.027
+08:55:09   seqkd ep1 step 200/358 lm 3.013
+08:55:38   seqkd ep1 step 250/358 lm 2.990
+08:56:06   seqkd ep1 step 300/358 lm 2.974
+08:56:33   seqkd ep1 step 350/358 lm 2.973
+08:57:10 [train] seqkd epoch 1: 3.3 min, val R-L 22.01
+08:57:39   seqkd ep2 step 50/358 lm 2.197
+08:58:07   seqkd ep2 step 100/358 lm 2.193
+08:58:35   seqkd ep2 step 150/358 lm 2.211
+08:59:03   seqkd ep2 step 200/358 lm 2.221
+08:59:31   seqkd ep2 step 250/358 lm 2.245
+08:59:58   seqkd ep2 step 300/358 lm 2.249
+09:00:26   seqkd ep2 step 350/358 lm 2.265
+09:01:03 [train] seqkd epoch 2: 3.3 min, val R-L 23.17
+09:01:30   seqkd ep3 step 50/358 lm 1.615
+09:01:58   seqkd ep3 step 100/358 lm 1.643
+09:02:25   seqkd ep3 step 150/358 lm 1.669
+09:02:53   seqkd ep3 step 200/358 lm 1.697
+09:03:23   seqkd ep3 step 250/358 lm 1.722
+09:03:51   seqkd ep3 step 300/358 lm 1.732
+09:04:20   seqkd ep3 step 350/358 lm 1.760
+09:04:57 [train] seqkd epoch 3: 3.3 min, val R-L 24.33
+09:05:27   seqkd ep4 step 50/358 lm 1.398
+09:05:55   seqkd ep4 step 100/358 lm 1.346
+09:06:22   seqkd ep4 step 150/358 lm 1.344
+09:06:50   seqkd ep4 step 200/358 lm 1.355
+09:07:18   seqkd ep4 step 250/358 lm 1.362
+09:07:45   seqkd ep4 step 300/358 lm 1.369
+09:08:13   seqkd ep4 step 350/358 lm 1.387
+09:08:50 [train] seqkd epoch 4: 3.3 min, val R-L 25.16
+09:09:18   seqkd ep5 step 50/358 lm 1.050
+09:09:46   seqkd ep5 step 100/358 lm 1.037
+09:10:14   seqkd ep5 step 150/358 lm 1.053
+09:10:43   seqkd ep5 step 200/358 lm 1.066
+09:11:10   seqkd ep5 step 250/358 lm 1.075
+09:11:39   seqkd ep5 step 300/358 lm 1.090
+09:12:06   seqkd ep5 step 350/358 lm 1.094
+09:12:43 [train] seqkd epoch 5: 3.3 min, val R-L 22.48
+09:13:12   seqkd ep6 step 50/358 lm 0.861
+09:13:40   seqkd ep6 step 100/358 lm 0.840
+09:14:08   seqkd ep6 step 150/358 lm 0.841
+09:14:35   seqkd ep6 step 200/358 lm 0.848
+09:15:03   seqkd ep6 step 250/358 lm 0.849
+09:15:32   seqkd ep6 step 300/358 lm 0.861
+09:15:59   seqkd ep6 step 350/358 lm 0.861
+09:16:33 [train] seqkd epoch 6: 3.3 min, val R-L 24.47
+09:17:01   seqkd ep7 step 50/358 lm 0.662
+09:17:30   seqkd ep7 step 100/358 lm 0.672
+09:17:58   seqkd ep7 step 150/358 lm 0.665
+09:18:25   seqkd ep7 step 200/358 lm 0.666
+09:18:54   seqkd ep7 step 250/358 lm 0.671
+09:19:21   seqkd ep7 step 300/358 lm 0.670
+09:19:49   seqkd ep7 step 350/358 lm 0.677
+09:20:24 [train] seqkd epoch 7: 3.3 min, val R-L 24.91
+09:20:53   seqkd ep8 step 50/358 lm 0.537
+09:21:22   seqkd ep8 step 100/358 lm 0.529
+09:21:49   seqkd ep8 step 150/358 lm 0.517
+09:22:17   seqkd ep8 step 200/358 lm 0.520
+09:22:44   seqkd ep8 step 250/358 lm 0.521
+09:23:12   seqkd ep8 step 300/358 lm 0.522
+09:23:40   seqkd ep8 step 350/358 lm 0.529
+09:24:16 [train] seqkd epoch 8: 3.3 min, val R-L 24.96
+09:24:43   seqkd ep9 step 50/358 lm 0.368
+09:25:12   seqkd ep9 step 100/358 lm 0.396
+09:25:41   seqkd ep9 step 150/358 lm 0.409
+09:26:09   seqkd ep9 step 200/358 lm 0.404
+09:26:36   seqkd ep9 step 250/358 lm 0.403
+09:27:03   seqkd ep9 step 300/358 lm 0.399
+09:27:31   seqkd ep9 step 350/358 lm 0.405
+09:28:05 [train] seqkd epoch 9: 3.3 min, val R-L 25.83
+09:28:35   seqkd ep10 step 50/358 lm 0.310
+09:29:03   seqkd ep10 step 100/358 lm 0.303
+09:29:31   seqkd ep10 step 150/358 lm 0.302
+09:29:59   seqkd ep10 step 200/358 lm 0.308
+09:30:28   seqkd ep10 step 250/358 lm 0.308
+09:30:56   seqkd ep10 step 300/358 lm 0.312
+09:31:21   seqkd ep10 step 350/358 lm 0.307
+09:31:57 [train] seqkd epoch 10: 3.3 min, val R-L 26.06
+09:32:25   seqkd ep11 step 50/358 lm 0.207
+09:32:53   seqkd ep11 step 100/358 lm 0.229
+09:33:21   seqkd ep11 step 150/358 lm 0.227
+09:33:48   seqkd ep11 step 200/358 lm 0.225
+09:34:19   seqkd ep11 step 250/358 lm 0.234
+09:34:46   seqkd ep11 step 300/358 lm 0.235
+09:35:13   seqkd ep11 step 350/358 lm 0.234
+09:35:49 [train] seqkd epoch 11: 3.3 min, val R-L 26.31
+09:36:17   seqkd ep12 step 50/358 lm 0.155
+09:36:45   seqkd ep12 step 100/358 lm 0.165
+09:37:12   seqkd ep12 step 150/358 lm 0.170
+09:37:40   seqkd ep12 step 200/358 lm 0.173
+09:38:07   seqkd ep12 step 250/358 lm 0.175
+09:38:36   seqkd ep12 step 300/358 lm 0.177
+09:39:04   seqkd ep12 step 350/358 lm 0.178
+09:39:38 [train] seqkd epoch 12: 3.3 min, val R-L 26.24
+09:40:06   seqkd ep13 step 50/358 lm 0.124
+09:40:35   seqkd ep13 step 100/358 lm 0.136
+09:41:04   seqkd ep13 step 150/358 lm 0.139
+09:41:32   seqkd ep13 step 200/358 lm 0.138
+09:41:59   seqkd ep13 step 250/358 lm 0.137
+09:42:26   seqkd ep13 step 300/358 lm 0.140
+09:42:54   seqkd ep13 step 350/358 lm 0.140
+09:43:24 [train] seqkd epoch 13: 3.3 min, val R-L 26.82
+09:43:53   seqkd ep14 step 50/358 lm 0.112
+09:44:21   seqkd ep14 step 100/358 lm 0.114
+09:44:48   seqkd ep14 step 150/358 lm 0.112
+09:45:16   seqkd ep14 step 200/358 lm 0.112
+09:45:45   seqkd ep14 step 250/358 lm 0.114
+09:46:13   seqkd ep14 step 300/358 lm 0.112
+09:46:40   seqkd ep14 step 350/358 lm 0.110
+09:47:14 [train] seqkd epoch 14: 3.3 min, val R-L 26.44
+09:47:43   seqkd ep15 step 50/358 lm 0.091
+09:48:11   seqkd ep15 step 100/358 lm 0.091
+09:48:38   seqkd ep15 step 150/358 lm 0.087
+09:49:06   seqkd ep15 step 200/358 lm 0.088
+09:49:34   seqkd ep15 step 250/358 lm 0.089
+09:50:03   seqkd ep15 step 300/358 lm 0.091
+09:50:30   seqkd ep15 step 350/358 lm 0.092
+09:51:01 [train] seqkd epoch 15: 3.3 min, val R-L 26.41
+09:51:30   seqkd ep16 step 50/358 lm 0.078
+09:51:58   seqkd ep16 step 100/358 lm 0.082
+09:52:25   seqkd ep16 step 150/358 lm 0.079
+09:52:53   seqkd ep16 step 200/358 lm 0.079
+09:53:22   seqkd ep16 step 250/358 lm 0.079
+09:53:49   seqkd ep16 step 300/358 lm 0.079
+09:54:16   seqkd ep16 step 350/358 lm 0.077
+09:54:48 [train] seqkd epoch 16: 3.3 min, val R-L 26.45
+09:55:16   seqkd ep17 step 50/358 lm 0.063
+09:55:45   seqkd ep17 step 100/358 lm 0.067
+09:56:11   seqkd ep17 step 150/358 lm 0.063
+09:56:39   seqkd ep17 step 200/358 lm 0.064
+09:57:07   seqkd ep17 step 250/358 lm 0.065
+09:57:33   seqkd ep17 step 300/358 lm 0.065
+09:58:03   seqkd ep17 step 350/358 lm 0.067
+09:58:37 [train] seqkd epoch 17: 3.3 min, val R-L 25.81
+09:59:05   seqkd ep18 step 50/358 lm 0.059
+09:59:33   seqkd ep18 step 100/358 lm 0.060
+10:00:02   seqkd ep18 step 150/358 lm 0.063
+10:00:28   seqkd ep18 step 200/358 lm 0.061
+10:00:56   seqkd ep18 step 250/358 lm 0.061
+10:01:24   seqkd ep18 step 300/358 lm 0.061
+10:01:53   seqkd ep18 step 350/358 lm 0.061
+10:02:25 [train] seqkd epoch 18: 3.3 min, val R-L 26.07
+10:02:53   seqkd ep19 step 50/358 lm 0.055
+10:03:19   seqkd ep19 step 100/358 lm 0.052
+10:03:46   seqkd ep19 step 150/358 lm 0.052
+10:04:15   seqkd ep19 step 200/358 lm 0.055
+10:04:42   seqkd ep19 step 250/358 lm 0.056
+10:05:12   seqkd ep19 step 300/358 lm 0.058
+10:05:41   seqkd ep19 step 350/358 lm 0.059
+10:06:13 [train] seqkd epoch 19: 3.3 min, val R-L 25.96
+10:06:39   seqkd ep20 step 50/358 lm 0.047
+10:07:06   seqkd ep20 step 100/358 lm 0.050
+10:07:36   seqkd ep20 step 150/358 lm 0.057
+10:08:05   seqkd ep20 step 200/358 lm 0.058
+10:08:33   seqkd ep20 step 250/358 lm 0.058
+10:09:01   seqkd ep20 step 300/358 lm 0.058
+10:09:28   seqkd ep20 step 350/358 lm 0.057
+10:10:01 [train] seqkd epoch 20: 3.3 min, val R-L 25.91
+10:11:25 [eval] seqkd dolly_test: greedy R-L 25.16, sampled R-L 23.81
+10:12:11 [eval] seqkd selfinst: greedy R-L 11.34, sampled R-L 10.92
+10:12:17 [eval] seqkd entropy on Dolly test answers: {'entropy_nats': 0.8989, 'top1_prob': 0.7411, 'tokens': 42990}
+10:12:18 [saved] /kaggle/working/outputs/L1/results_L1.json
+10:12:18 done.

@@ -1,0 +1,63 @@
+21:21:55 run B: jobs ['kd_fkl', 'kd_rkl'] on cuda (Tesla T4)
+21:22:14 data: train 11435, dev 1000, dolly_test 500, selfinst 242
+21:22:21 tokenized train examples kept: 11435; mean length 146 tokens
+21:23:00 teacher loaded in 39s (1558M params)
+21:23:00 ========== kd_fkl ==========
+21:23:05 [train] kd_fkl: 11435 examples, micro 4 x accum 8, 1074 optimizer steps
+21:24:50   kd_fkl ep1 step 50/358 lm 3.086 kd 3.0781
+21:26:35   kd_fkl ep1 step 100/358 lm 3.031 kd 3.0235
+21:28:16   kd_fkl ep1 step 150/358 lm 3.015 kd 3.0080
+21:29:59   kd_fkl ep1 step 200/358 lm 2.982 kd 2.9745
+21:31:43   kd_fkl ep1 step 250/358 lm 2.969 kd 2.9616
+21:33:30   kd_fkl ep1 step 300/358 lm 2.965 kd 2.9577
+21:35:16   kd_fkl ep1 step 350/358 lm 2.947 kd 2.9388
+21:36:05 [train] kd_fkl epoch 1: 12.5 min, val R-L 23.85
+21:37:54   kd_fkl ep2 step 50/358 lm 2.138 kd 2.1306
+21:39:37   kd_fkl ep2 step 100/358 lm 2.149 kd 2.1412
+21:41:21   kd_fkl ep2 step 150/358 lm 2.161 kd 2.1539
+21:43:01   kd_fkl ep2 step 200/358 lm 2.146 kd 2.1393
+21:44:48   kd_fkl ep2 step 250/358 lm 2.139 kd 2.1313
+21:46:35   kd_fkl ep2 step 300/358 lm 2.140 kd 2.1331
+21:48:16   kd_fkl ep2 step 350/358 lm 2.148 kd 2.1406
+21:49:03 [train] kd_fkl epoch 2: 12.4 min, val R-L 26.09
+21:50:51   kd_fkl ep3 step 50/358 lm 1.653 kd 1.6451
+21:52:36   kd_fkl ep3 step 100/358 lm 1.655 kd 1.6481
+21:54:18   kd_fkl ep3 step 150/358 lm 1.635 kd 1.6277
+21:55:59   kd_fkl ep3 step 200/358 lm 1.625 kd 1.6180
+21:57:44   kd_fkl ep3 step 250/358 lm 1.620 kd 1.6132
+21:59:25   kd_fkl ep3 step 300/358 lm 1.621 kd 1.6137
+22:01:12   kd_fkl ep3 step 350/358 lm 1.625 kd 1.6177
+22:01:57 [train] kd_fkl epoch 3: 12.4 min, val R-L 25.49
+22:03:40 [eval] kd_fkl dolly_test: greedy R-L 24.31, sampled R-L 17.97
+22:04:32 [eval] kd_fkl selfinst: greedy R-L 13.06, sampled R-L 9.15
+22:04:32 [saved] /kaggle/working/outputs/results_B.json
+22:04:32 ========== kd_rkl ==========
+22:04:33 [train] kd_rkl: 11435 examples, micro 4 x accum 8, 1074 optimizer steps
+22:06:16   kd_rkl ep1 step 50/358 lm 3.383 kd 8.5292
+22:08:02   kd_rkl ep1 step 100/358 lm 3.319 kd 8.2396
+22:09:43   kd_rkl ep1 step 150/358 lm 3.294 kd 8.1357
+22:11:27   kd_rkl ep1 step 200/358 lm 3.259 kd 8.0080
+22:13:12   kd_rkl ep1 step 250/358 lm 3.244 kd 7.9406
+22:14:59   kd_rkl ep1 step 300/358 lm 3.241 kd 7.9017
+22:16:46   kd_rkl ep1 step 350/358 lm 3.221 kd 7.8480
+22:17:35 [train] kd_rkl epoch 1: 12.5 min, val R-L 24.43
+22:19:24   kd_rkl ep2 step 50/358 lm 2.641 kd 6.3625
+22:21:07   kd_rkl ep2 step 100/358 lm 2.668 kd 6.4268
+22:22:52   kd_rkl ep2 step 150/358 lm 2.679 kd 6.4386
+22:24:32   kd_rkl ep2 step 200/358 lm 2.662 kd 6.4068
+22:26:20   kd_rkl ep2 step 250/358 lm 2.650 kd 6.3623
+22:28:06   kd_rkl ep2 step 300/358 lm 2.648 kd 6.3547
+22:29:48   kd_rkl ep2 step 350/358 lm 2.654 kd 6.3664
+22:30:36 [train] kd_rkl epoch 2: 12.5 min, val R-L 27.11
+22:32:24   kd_rkl ep3 step 50/358 lm 2.266 kd 5.3407
+22:34:10   kd_rkl ep3 step 100/358 lm 2.267 kd 5.3475
+22:35:53   kd_rkl ep3 step 150/358 lm 2.247 kd 5.3067
+22:37:34   kd_rkl ep3 step 200/358 lm 2.245 kd 5.3016
+22:39:20   kd_rkl ep3 step 250/358 lm 2.240 kd 5.2855
+22:41:01   kd_rkl ep3 step 300/358 lm 2.243 kd 5.2938
+22:42:49   kd_rkl ep3 step 350/358 lm 2.248 kd 5.3003
+22:43:36 [train] kd_rkl epoch 3: 12.5 min, val R-L 27.00
+22:45:19 [eval] kd_rkl dolly_test: greedy R-L 24.98, sampled R-L 23.48
+22:46:12 [eval] kd_rkl selfinst: greedy R-L 11.92, sampled R-L 12.15
+22:46:13 [saved] /kaggle/working/outputs/results_B.json
+22:46:13 done.

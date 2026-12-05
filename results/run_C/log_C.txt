@@ -1,0 +1,34 @@
+23:00:39 run C: jobs ['kd_topk'] on cuda (Tesla T4)
+23:00:55 data: train 11435, dev 1000, dolly_test 500, selfinst 242
+23:01:01 tokenized train examples kept: 11435; mean length 146 tokens
+23:01:40 teacher loaded in 38s (1558M params)
+23:01:40 ========== kd_topk ==========
+23:01:47 [train] kd_topk: 11435 examples, micro 4 x accum 8, 1074 optimizer steps
+23:03:42   kd_topk ep1 step 50/358 lm 3.088 kd 3.0813
+23:05:41   kd_topk ep1 step 100/358 lm 3.037 kd 3.0301
+23:07:35   kd_topk ep1 step 150/358 lm 3.019 kd 3.0123
+23:09:32   kd_topk ep1 step 200/358 lm 2.985 kd 2.9781
+23:11:30   kd_topk ep1 step 250/358 lm 2.971 kd 2.9638
+23:13:31   kd_topk ep1 step 300/358 lm 2.967 kd 2.9595
+23:15:32   kd_topk ep1 step 350/358 lm 2.948 kd 2.9412
+23:16:22 [train] kd_topk epoch 1: 14.1 min, val R-L 23.81
+23:18:25   kd_topk ep2 step 50/358 lm 2.137 kd 2.1303
+23:20:22   kd_topk ep2 step 100/358 lm 2.148 kd 2.1411
+23:22:20   kd_topk ep2 step 150/358 lm 2.160 kd 2.1532
+23:24:13   kd_topk ep2 step 200/358 lm 2.145 kd 2.1384
+23:26:15   kd_topk ep2 step 250/358 lm 2.136 kd 2.1295
+23:28:16   kd_topk ep2 step 300/358 lm 2.137 kd 2.1305
+23:30:10   kd_topk ep2 step 350/358 lm 2.145 kd 2.1385
+23:30:56 [train] kd_topk epoch 2: 14.1 min, val R-L 26.64
+23:32:58   kd_topk ep3 step 50/358 lm 1.654 kd 1.6467
+23:34:58   kd_topk ep3 step 100/358 lm 1.655 kd 1.6482
+23:36:54   kd_topk ep3 step 150/358 lm 1.633 kd 1.6261
+23:38:48   kd_topk ep3 step 200/358 lm 1.623 kd 1.6165
+23:40:47   kd_topk ep3 step 250/358 lm 1.618 kd 1.6121
+23:42:41   kd_topk ep3 step 300/358 lm 1.620 kd 1.6138
+23:44:43   kd_topk ep3 step 350/358 lm 1.625 kd 1.6190
+23:45:31 [train] kd_topk epoch 3: 14.1 min, val R-L 25.78
+23:47:12 [eval] kd_topk dolly_test: greedy R-L 23.80, sampled R-L 18.23
+23:48:05 [eval] kd_topk selfinst: greedy R-L 12.47, sampled R-L 9.53
+23:48:05 [saved] /kaggle/working/outputs/results_C.json
+23:48:05 done.

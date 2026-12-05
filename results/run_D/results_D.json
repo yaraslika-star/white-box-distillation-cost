@@ -1,0 +1,188 @@
+{
+  "config": {
+    "student": "gpt2",
+    "teacher": "MiniLLM/teacher-gpt2-1.5B",
+    "tokenizer": "gpt2",
+    "dolly_repo": "MiniLLM/dolly",
+    "selfinst_repo": "MiniLLM/self-inst",
+    "data_dir": null,
+    "out_dir": "/kaggle/working/outputs/D",
+    "run": "D",
+    "seed": 10,
+    "epochs": 3,
+    "dev_num": 1000,
+    "max_prompt_len": 256,
+    "max_len": 512,
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "clip_grad": 1.0,
+    "batch_size": 32,
+    "micro_batch": 8,
+    "micro_batch_kd": 4,
+    "kd_ratio": 0.5,
+    "topk": 20,
+    "gen_max_new": 256,
+    "gen_batch": 32,
+    "teacher_gen_batch": 24,
+    "val_n": 300,
+    "sample_seeds": "",
+    "entropy_n": 500,
+    "train_limit": 0,
+    "test_limit": 0,
+    "seqkd_answers": "",
+    "topk_path": "",
+    "save_model": true,
+    "fp16": true,
+    "preset": "D"
+  },
+  "jobs": {
+    "teacher_entropy": {
+      "entropy_dolly_test": {
+        "entropy_nats": 0.7716,
+        "top1_prob": 0.7952,
+        "tokens": 42990
+      }
+    },
+    "topk_store": {
+      "store": {
+        "seconds": 896.4,
+        "minutes": 14.94,
+        "tokens": 849383,
+        "file_mb": 100.5,
+        "peak_gpu_mem_gb": 3.65,
+        "mean_top_k_mass": 0.9998
+      }
+    },
+    "kd_fkl_top20s": {
+      "cost": {
+        "train_seconds": 643.7,
+        "train_minutes": 10.73,
+        "peak_gpu_mem_gb": 8.73,
+        "tokens_seen": 4995063,
+        "tokens_per_second": 7760.1,
+        "micro_batch": 8,
+        "grad_accum": 4,
+        "epochs": 3,
+        "best_epoch": 3,
+        "best_val_rougeL": 24.87,
+        "kd_ratio": 0.5,
+        "teacher_on_gpu": false,
+        "gpu": "Tesla T4"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_seconds": 215.2,
+          "lm_loss": 2.9648,
+          "kd_loss": 2.95741,
+          "val_rougeL_greedy": 20.26
+        },
+        {
+          "epoch": 2,
+          "train_seconds": 214.0,
+          "lm_loss": 2.1587,
+          "kd_loss": 2.15162,
+          "val_rougeL_greedy": 24.74
+        },
+        {
+          "epoch": 3,
+          "train_seconds": 214.5,
+          "lm_loss": 1.6234,
+          "kd_loss": 1.61689,
+          "val_rougeL_greedy": 24.87
+        }
+      ],
+      "eval": {
+        "dolly_test": {
+          "rougeL_greedy": 24.88,
+          "rougeL_sampled": 20.73,
+          "rougeL_sampled_per_seed": [
+            20.73
+          ],
+          "n": 500,
+          "greedy_gen_seconds": 48.1
+        },
+        "selfinst": {
+          "rougeL_greedy": 12.46,
+          "rougeL_sampled": 9.58,
+          "rougeL_sampled_per_seed": [
+            9.58
+          ],
+          "n": 242,
+          "greedy_gen_seconds": 25.6
+        },
+        "entropy_dolly_test": {
+          "entropy_nats": 2.1167,
+          "top1_prob": 0.5478,
+          "tokens": 42990
+        }
+      }
+    },
+    "kd_rkl_top20s": {
+      "cost": {
+        "train_seconds": 682.7,
+        "train_minutes": 11.38,
+        "peak_gpu_mem_gb": 10.14,
+        "tokens_seen": 4995063,
+        "tokens_per_second": 7316.8,
+        "micro_batch": 8,
+        "grad_accum": 4,
+        "epochs": 3,
+        "best_epoch": 3,
+        "best_val_rougeL": 27.5,
+        "kd_ratio": 0.5,
+        "teacher_on_gpu": false,
+        "gpu": "Tesla T4"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_seconds": 227.8,
+          "lm_loss": 3.3066,
+          "kd_loss": 8.50721,
+          "val_rougeL_greedy": 24.57
+        },
+        {
+          "epoch": 2,
+          "train_seconds": 227.7,
+          "lm_loss": 2.8089,
+          "kd_loss": 6.9193,
+          "val_rougeL_greedy": 26.56
+        },
+        {
+          "epoch": 3,
+          "train_seconds": 227.2,
+          "lm_loss": 2.4215,
+          "kd_loss": 5.83863,
+          "val_rougeL_greedy": 27.5
+        }
+      ],
+      "eval": {
+        "dolly_test": {
+          "rougeL_greedy": 25.48,
+          "rougeL_sampled": 22.82,
+          "rougeL_sampled_per_seed": [
+            22.82
+          ],
+          "n": 500,
+          "greedy_gen_seconds": 47.8
+        },
+        "selfinst": {
+          "rougeL_greedy": 13.23,
+          "rougeL_sampled": 10.13,
+          "rougeL_sampled_per_seed": [
+            10.13
+          ],
+          "n": 242,
+          "greedy_gen_seconds": 25.6
+        },
+        "entropy_dolly_test": {
+          "entropy_nats": 2.0207,
+          "top1_prob": 0.6648,
+          "tokens": 42990
+        }
+      }
+    }
+  },
+  "teacher_weights_gpu_gb": 2.97
+}

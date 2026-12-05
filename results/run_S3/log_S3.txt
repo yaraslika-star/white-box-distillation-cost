@@ -1,0 +1,187 @@
+20:08:53 preset S3: jobs ['sft', 'seqkd', 'kd_fkl', 'kd_rkl', 'topk_store', 'kd_fkl_top20s', 'kd_rkl_top20s'], seed 30, epochs 3, on cuda (Tesla T4)
+20:09:14 data: train 11435 (11435 kept), dev 300, dolly_test 500, selfinst 242
+20:09:53 ========== sft ==========
+20:10:00 [train] sft: 11435 examples, micro 8 x accum 4, 1074 steps, loss CE
+20:10:29   sft ep1 step 50/358 lm 3.103
+20:10:55   sft ep1 step 100/358 lm 3.047
+20:11:23   sft ep1 step 150/358 lm 3.013
+20:11:51   sft ep1 step 200/358 lm 2.996
+20:12:21   sft ep1 step 250/358 lm 2.984
+20:12:50   sft ep1 step 300/358 lm 2.973
+20:13:22   sft ep1 step 350/358 lm 2.962
+20:14:02 [train] sft epoch 1: 3.4 min, val R-L 20.89
+20:14:34   sft ep2 step 50/358 lm 2.166
+20:15:06   sft ep2 step 100/358 lm 2.178
+20:15:36   sft ep2 step 150/358 lm 2.178
+20:16:04   sft ep2 step 200/358 lm 2.164
+20:16:33   sft ep2 step 250/358 lm 2.160
+20:17:05   sft ep2 step 300/358 lm 2.162
+20:17:35   sft ep2 step 350/358 lm 2.160
+20:18:09 [train] sft epoch 2: 3.6 min, val R-L 25.69
+20:18:40   sft ep3 step 50/358 lm 1.595
+20:19:11   sft ep3 step 100/358 lm 1.651
+20:19:41   sft ep3 step 150/358 lm 1.627
+20:20:11   sft ep3 step 200/358 lm 1.613
+20:20:42   sft ep3 step 250/358 lm 1.628
+20:21:12   sft ep3 step 300/358 lm 1.616
+20:21:42   sft ep3 step 350/358 lm 1.622
+20:22:18 [train] sft epoch 3: 3.6 min, val R-L 26.55
+20:23:57 [eval] sft dolly_test: greedy R-L 24.54, sampled R-L 19.44
+20:24:48 [eval] sft selfinst: greedy R-L 13.31, sampled R-L 10.45
+20:24:55 [eval] sft entropy on Dolly test answers: {'entropy_nats': 2.1132, 'top1_prob': 0.5467, 'tokens': 42990}
+20:24:55 [saved] /kaggle/working/outputs/S3/results_S3.json
+20:24:55 ========== seqkd ==========
+20:24:56 [seqkd] reusing 11435 teacher answers from /kaggle/input/datasets/yaraslika/seqkd-teacher-answers/seqkd_teacher_answers.jsonl (original generation 6757.3s)
+20:25:05 [train] seqkd: 11435 examples, micro 8 x accum 4, 1074 steps, loss CE
+20:25:35   seqkd ep1 step 50/358 lm 3.133
+20:26:03   seqkd ep1 step 100/358 lm 3.066
+20:26:32   seqkd ep1 step 150/358 lm 3.020
+20:27:01   seqkd ep1 step 200/358 lm 2.998
+20:27:31   seqkd ep1 step 250/358 lm 2.980
+20:28:00   seqkd ep1 step 300/358 lm 2.960
+20:28:29   seqkd ep1 step 350/358 lm 2.949
+20:29:06 [train] seqkd epoch 1: 3.5 min, val R-L 24.12
+20:29:37   seqkd ep2 step 50/358 lm 2.164
+20:30:07   seqkd ep2 step 100/358 lm 2.164
+20:30:36   seqkd ep2 step 150/358 lm 2.157
+20:31:03   seqkd ep2 step 200/358 lm 2.144
+20:31:30   seqkd ep2 step 250/358 lm 2.138
+20:32:01   seqkd ep2 step 300/358 lm 2.135
+20:32:30   seqkd ep2 step 350/358 lm 2.130
+20:33:04 [train] seqkd epoch 2: 3.5 min, val R-L 26.09
+20:33:33   seqkd ep3 step 50/358 lm 1.558
+20:34:04   seqkd ep3 step 100/358 lm 1.617
+20:34:33   seqkd ep3 step 150/358 lm 1.600
+20:35:01   seqkd ep3 step 200/358 lm 1.586
+20:35:30   seqkd ep3 step 250/358 lm 1.595
+20:35:59   seqkd ep3 step 300/358 lm 1.581
+20:36:28   seqkd ep3 step 350/358 lm 1.586
+20:37:02 [train] seqkd epoch 3: 3.5 min, val R-L 27.15
+20:38:38 [eval] seqkd dolly_test: greedy R-L 24.35, sampled R-L 19.24
+20:39:26 [eval] seqkd selfinst: greedy R-L 12.83, sampled R-L 10.09
+20:39:34 [eval] seqkd entropy on Dolly test answers: {'entropy_nats': 2.0739, 'top1_prob': 0.5511, 'tokens': 42990}
+20:39:34 [saved] /kaggle/working/outputs/S3/results_S3.json
+20:39:34 ========== kd_fkl ==========
+20:39:34 [train] kd_fkl: 11435 examples, micro 4 x accum 8, 1074 steps, loss 0.5 CE + 0.5 fkl
+20:41:35   kd_fkl ep1 step 50/358 lm 3.046 kd 3.0389
+20:43:42   kd_fkl ep1 step 100/358 lm 3.018 kd 3.0107
+20:45:48   kd_fkl ep1 step 150/358 lm 2.996 kd 2.9888
+20:47:43   kd_fkl ep1 step 200/358 lm 2.993 kd 2.9860
+20:49:46   kd_fkl ep1 step 250/358 lm 2.982 kd 2.9740
+20:51:51   kd_fkl ep1 step 300/358 lm 2.962 kd 2.9538
+20:53:53   kd_fkl ep1 step 350/358 lm 2.941 kd 2.9330
+20:54:45 [train] kd_fkl epoch 1: 14.6 min, val R-L 23.99
+20:56:41   kd_fkl ep2 step 50/358 lm 2.125 kd 2.1174
+20:58:45   kd_fkl ep2 step 100/358 lm 2.170 kd 2.1629
+21:00:48   kd_fkl ep2 step 150/358 lm 2.159 kd 2.1520
+21:02:51   kd_fkl ep2 step 200/358 lm 2.165 kd 2.1577
+21:04:56   kd_fkl ep2 step 250/358 lm 2.161 kd 2.1537
+21:06:59   kd_fkl ep2 step 300/358 lm 2.150 kd 2.1429
+21:09:03   kd_fkl ep2 step 350/358 lm 2.142 kd 2.1349
+21:09:55 [train] kd_fkl epoch 2: 14.6 min, val R-L 25.21
+21:11:56   kd_fkl ep3 step 50/358 lm 1.652 kd 1.6455
+21:14:05   kd_fkl ep3 step 100/358 lm 1.686 kd 1.6787
+21:16:03   kd_fkl ep3 step 150/358 lm 1.654 kd 1.6476
+21:18:06   kd_fkl ep3 step 200/358 lm 1.642 kd 1.6350
+21:20:09   kd_fkl ep3 step 250/358 lm 1.633 kd 1.6260
+21:22:11   kd_fkl ep3 step 300/358 lm 1.638 kd 1.6306
+21:24:13   kd_fkl ep3 step 350/358 lm 1.630 kd 1.6236
+21:25:01 [train] kd_fkl epoch 3: 14.6 min, val R-L 26.26
+21:26:35 [eval] kd_fkl dolly_test: greedy R-L 24.93, sampled R-L 20.17
+21:27:29 [eval] kd_fkl selfinst: greedy R-L 12.79, sampled R-L 9.41
+21:27:36 [eval] kd_fkl entropy on Dolly test answers: {'entropy_nats': 2.1522, 'top1_prob': 0.5422, 'tokens': 42990}
+21:27:36 [saved] /kaggle/working/outputs/S3/results_S3.json
+21:27:36 ========== kd_rkl ==========
+21:27:36 [train] kd_rkl: 11435 examples, micro 4 x accum 8, 1074 steps, loss 0.5 CE + 0.5 rkl
+21:29:37   kd_rkl ep1 step 50/358 lm 3.368 kd 8.4324
+21:31:45   kd_rkl ep1 step 100/358 lm 3.320 kd 8.1844
+21:33:52   kd_rkl ep1 step 150/358 lm 3.289 kd 8.0590
+21:35:48   kd_rkl ep1 step 200/358 lm 3.282 kd 8.0154
+21:37:53   kd_rkl ep1 step 250/358 lm 3.268 kd 7.9709
+21:39:59   kd_rkl ep1 step 300/358 lm 3.246 kd 7.8955
+21:42:01   kd_rkl ep1 step 350/358 lm 3.222 kd 7.8306
+21:42:53 [train] kd_rkl epoch 1: 14.7 min, val R-L 25.75
+21:44:48   kd_rkl ep2 step 50/358 lm 2.651 kd 6.4213
+21:46:54   kd_rkl ep2 step 100/358 lm 2.706 kd 6.5243
+21:48:58   kd_rkl ep2 step 150/358 lm 2.687 kd 6.4624
+21:51:02   kd_rkl ep2 step 200/358 lm 2.686 kd 6.4564
+21:53:08   kd_rkl ep2 step 250/358 lm 2.674 kd 6.4229
+21:55:11   kd_rkl ep2 step 300/358 lm 2.658 kd 6.3869
+21:57:15   kd_rkl ep2 step 350/358 lm 2.645 kd 6.3519
+21:58:09 [train] kd_rkl epoch 2: 14.7 min, val R-L 26.99
+22:00:10   kd_rkl ep3 step 50/358 lm 2.271 kd 5.3665
+22:02:20   kd_rkl ep3 step 100/358 lm 2.298 kd 5.4050
+22:04:18   kd_rkl ep3 step 150/358 lm 2.272 kd 5.3565
+22:06:22   kd_rkl ep3 step 200/358 lm 2.259 kd 5.3281
+22:08:25   kd_rkl ep3 step 250/358 lm 2.251 kd 5.3062
+22:10:28   kd_rkl ep3 step 300/358 lm 2.256 kd 5.3123
+22:12:30   kd_rkl ep3 step 350/358 lm 2.249 kd 5.2973
+22:13:19 [train] kd_rkl epoch 3: 14.7 min, val R-L 27.38
+22:14:46 [eval] kd_rkl dolly_test: greedy R-L 25.11, sampled R-L 24.8
+22:15:39 [eval] kd_rkl selfinst: greedy R-L 13.73, sampled R-L 12.86
+22:15:46 [eval] kd_rkl entropy on Dolly test answers: {'entropy_nats': 1.3925, 'top1_prob': 0.6829, 'tokens': 42990}
+22:15:46 [saved] /kaggle/working/outputs/S3/results_S3.json
+22:15:46 ========== topk_store ==========
+22:32:37 [store] top-20 for 849383 tokens in 16.9 min, 100.5 MB, teacher mass in top-20: 0.9998
+22:32:37 [saved] /kaggle/working/outputs/S3/results_S3.json
+22:32:37 ========== kd_fkl_top20s ==========
+22:32:39 [train] kd_fkl_top20s: 11435 examples, micro 8 x accum 4, 1074 steps, loss 0.5 CE + 0.5 fkl_topk (stored top-k)
+22:33:12   kd_fkl_top20s ep1 step 50/358 lm 3.102 kd 3.0948
+22:33:42   kd_fkl_top20s ep1 step 100/358 lm 3.049 kd 3.0418
+22:34:14   kd_fkl_top20s ep1 step 150/358 lm 3.013 kd 3.0059
+22:34:45   kd_fkl_top20s ep1 step 200/358 lm 2.998 kd 2.9907
+22:35:18   kd_fkl_top20s ep1 step 250/358 lm 2.985 kd 2.9781
+22:35:49   kd_fkl_top20s ep1 step 300/358 lm 2.974 kd 2.9671
+22:36:22   kd_fkl_top20s ep1 step 350/358 lm 2.963 kd 2.9556
+22:37:00 [train] kd_fkl_top20s epoch 1: 3.8 min, val R-L 21.50
+22:37:34   kd_fkl_top20s ep2 step 50/358 lm 2.163 kd 2.1562
+22:38:08   kd_fkl_top20s ep2 step 100/358 lm 2.175 kd 2.1681
+22:38:38   kd_fkl_top20s ep2 step 150/358 lm 2.174 kd 2.1672
+22:39:08   kd_fkl_top20s ep2 step 200/358 lm 2.160 kd 2.1529
+22:39:38   kd_fkl_top20s ep2 step 250/358 lm 2.155 kd 2.1481
+22:40:11   kd_fkl_top20s ep2 step 300/358 lm 2.158 kd 2.1513
+22:40:43   kd_fkl_top20s ep2 step 350/358 lm 2.156 kd 2.1492
+22:41:17 [train] kd_fkl_top20s epoch 2: 3.8 min, val R-L 26.30
+22:41:49   kd_fkl_top20s ep3 step 50/358 lm 1.589 kd 1.5832
+22:42:22   kd_fkl_top20s ep3 step 100/358 lm 1.647 kd 1.6400
+22:42:53   kd_fkl_top20s ep3 step 150/358 lm 1.623 kd 1.6168
+22:43:24   kd_fkl_top20s ep3 step 200/358 lm 1.610 kd 1.6040
+22:43:56   kd_fkl_top20s ep3 step 250/358 lm 1.626 kd 1.6191
+22:44:28   kd_fkl_top20s ep3 step 300/358 lm 1.614 kd 1.6076
+22:44:59   kd_fkl_top20s ep3 step 350/358 lm 1.620 kd 1.6137
+22:45:36 [train] kd_fkl_top20s epoch 3: 3.8 min, val R-L 26.61
+22:47:16 [eval] kd_fkl_top20s dolly_test: greedy R-L 24.41, sampled R-L 19.75
+22:48:09 [eval] kd_fkl_top20s selfinst: greedy R-L 13.77, sampled R-L 10.03
+22:48:16 [eval] kd_fkl_top20s entropy on Dolly test answers: {'entropy_nats': 2.113, 'top1_prob': 0.5469, 'tokens': 42990}
+22:48:16 [saved] /kaggle/working/outputs/S3/results_S3.json
+22:48:16 ========== kd_rkl_top20s ==========
+22:48:16 [train] kd_rkl_top20s: 11435 examples, micro 8 x accum 4, 1074 steps, loss 0.5 CE + 0.5 rkl_topk (stored top-k)
+22:48:51   kd_rkl_top20s ep1 step 50/358 lm 3.396 kd 9.3843
+22:49:23   kd_rkl_top20s ep1 step 100/358 lm 3.340 kd 9.0811
+22:49:57   kd_rkl_top20s ep1 step 150/358 lm 3.321 kd 8.8814
+22:50:30   kd_rkl_top20s ep1 step 200/358 lm 3.321 kd 8.7735
+22:51:05   kd_rkl_top20s ep1 step 250/358 lm 3.319 kd 8.6792
+22:51:38   kd_rkl_top20s ep1 step 300/358 lm 3.316 kd 8.6061
+22:52:13   kd_rkl_top20s ep1 step 350/358 lm 3.311 kd 8.5366
+22:52:53 [train] kd_rkl_top20s epoch 1: 4.0 min, val R-L 22.87
+22:53:29   kd_rkl_top20s ep2 step 50/358 lm 2.822 kd 6.9677
+22:54:04   kd_rkl_top20s ep2 step 100/358 lm 2.841 kd 7.0151
+22:54:37   kd_rkl_top20s ep2 step 150/358 lm 2.836 kd 7.0183
+22:55:08   kd_rkl_top20s ep2 step 200/358 lm 2.821 kd 6.9798
+22:55:40   kd_rkl_top20s ep2 step 250/358 lm 2.818 kd 6.9666
+22:56:16   kd_rkl_top20s ep2 step 300/358 lm 2.815 kd 6.9452
+22:56:50   kd_rkl_top20s ep2 step 350/358 lm 2.809 kd 6.9264
+22:57:28 [train] kd_rkl_top20s epoch 2: 4.0 min, val R-L 26.95
+22:58:02   kd_rkl_top20s ep3 step 50/358 lm 2.397 kd 5.8440
+22:58:37   kd_rkl_top20s ep3 step 100/358 lm 2.444 kd 5.9066
+22:59:10   kd_rkl_top20s ep3 step 150/358 lm 2.418 kd 5.8388
+22:59:42   kd_rkl_top20s ep3 step 200/358 lm 2.402 kd 5.8184
+23:00:17   kd_rkl_top20s ep3 step 250/358 lm 2.416 kd 5.8399
+23:00:51   kd_rkl_top20s ep3 step 300/358 lm 2.409 kd 5.8213
+23:01:23   kd_rkl_top20s ep3 step 350/358 lm 2.415 kd 5.8404
+23:02:00 [train] kd_rkl_top20s epoch 3: 4.0 min, val R-L 27.09
+23:03:43 [eval] kd_rkl_top20s dolly_test: greedy R-L 25.42, sampled R-L 22.74
+23:04:38 [eval] kd_rkl_top20s selfinst: greedy R-L 12.12, sampled R-L 9.88
+23:04:45 [eval] kd_rkl_top20s entropy on Dolly test answers: {'entropy_nats': 2.0126, 'top1_prob': 0.6652, 'tokens': 42990}
+23:04:45 [saved] /kaggle/working/outputs/S3/results_S3.json
+23:04:45 done.

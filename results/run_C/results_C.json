@@ -1,0 +1,94 @@
+{
+  "config": {
+    "student": "gpt2",
+    "teacher": "MiniLLM/teacher-gpt2-1.5B",
+    "tokenizer": "gpt2",
+    "dolly_repo": "MiniLLM/dolly",
+    "selfinst_repo": "MiniLLM/self-inst",
+    "data_dir": null,
+    "out_dir": "/kaggle/working/outputs",
+    "run": "C",
+    "seed": 10,
+    "dev_num": 1000,
+    "max_prompt_len": 256,
+    "max_len": 512,
+    "epochs": 3,
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "clip_grad": 1.0,
+    "batch_size": 32,
+    "micro_batch": 8,
+    "micro_batch_kd": 4,
+    "kd_ratio": 0.5,
+    "topk": 20,
+    "gen_max_new": 256,
+    "gen_batch": 32,
+    "teacher_gen_batch": 24,
+    "val_n": 300,
+    "sample_seeds": "10",
+    "train_limit": 0,
+    "test_limit": 0,
+    "fp16": true
+  },
+  "jobs": {
+    "kd_topk": {
+      "cost": {
+        "train_seconds": 2535.3,
+        "train_minutes": 42.26,
+        "peak_gpu_mem_gb": 8.59,
+        "tokens_seen": 4995063,
+        "tokens_per_second": 1970.2,
+        "micro_batch": 4,
+        "grad_accum": 8,
+        "epochs": 3,
+        "best_epoch": 2,
+        "best_val_rougeL": 26.64,
+        "gpu": "Tesla T4"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_seconds": 844.1,
+          "lm_loss": 2.946,
+          "kd_loss": 2.9388,
+          "val_rougeL_greedy": 23.81
+        },
+        {
+          "epoch": 2,
+          "train_seconds": 845.6,
+          "lm_loss": 2.1454,
+          "kd_loss": 2.13849,
+          "val_rougeL_greedy": 26.64
+        },
+        {
+          "epoch": 3,
+          "train_seconds": 845.6,
+          "lm_loss": 1.6283,
+          "kd_loss": 1.6218,
+          "val_rougeL_greedy": 25.78
+        }
+      ],
+      "eval": {
+        "dolly_test": {
+          "rougeL_greedy": 23.8,
+          "rougeL_sampled": 18.23,
+          "rougeL_sampled_per_seed": [
+            18.23
+          ],
+          "n": 500,
+          "greedy_gen_seconds": 49.4
+        },
+        "selfinst": {
+          "rougeL_greedy": 12.47,
+          "rougeL_sampled": 9.53,
+          "rougeL_sampled_per_seed": [
+            9.53
+          ],
+          "n": 242,
+          "greedy_gen_seconds": 25.8
+        }
+      }
+    }
+  },
+  "teacher_weights_gpu_gb": 2.97
+}

@@ -1,0 +1,410 @@
+{
+  "config": {
+    "student": "gpt2",
+    "teacher": "MiniLLM/teacher-gpt2-1.5B",
+    "tokenizer": "gpt2",
+    "dolly_repo": "MiniLLM/dolly",
+    "selfinst_repo": "MiniLLM/self-inst",
+    "data_dir": null,
+    "out_dir": "/kaggle/working/outputs/L1",
+    "run": "L1",
+    "seed": 10,
+    "epochs": 20,
+    "dev_num": 1000,
+    "max_prompt_len": 256,
+    "max_len": 512,
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "clip_grad": 1.0,
+    "batch_size": 32,
+    "micro_batch": 8,
+    "micro_batch_kd": 4,
+    "kd_ratio": 0.5,
+    "topk": 20,
+    "gen_max_new": 256,
+    "gen_batch": 32,
+    "teacher_gen_batch": 24,
+    "val_n": 300,
+    "sample_seeds": "",
+    "entropy_n": 500,
+    "train_limit": 0,
+    "test_limit": 0,
+    "seqkd_answers": "",
+    "topk_path": "",
+    "save_model": true,
+    "fp16": true,
+    "preset": "L1"
+  },
+  "jobs": {
+    "sft": {
+      "cost": {
+        "train_seconds": 4165.6,
+        "train_minutes": 69.43,
+        "peak_gpu_mem_gb": 8.05,
+        "tokens_seen": 33300420,
+        "tokens_per_second": 7994.2,
+        "micro_batch": 8,
+        "grad_accum": 4,
+        "epochs": 20,
+        "best_epoch": 20,
+        "best_val_rougeL": 27.25,
+        "kd_ratio": null,
+        "teacher_on_gpu": false,
+        "gpu": "Tesla T4"
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_seconds": 205.2,
+          "lm_loss": 2.9876,
+          "kd_loss": null,
+          "val_rougeL_greedy": 22.47
+        },
+        {
+          "epoch": 2,
+          "train_seconds": 208.7,
+          "lm_loss": 2.3015,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.09
+        },
+        {
+          "epoch": 3,
+          "train_seconds": 209.0,
+          "lm_loss": 1.7992,
+          "kd_loss": null,
+          "val_rougeL_greedy": 23.4
+        },
+        {
+          "epoch": 4,
+          "train_seconds": 208.6,
+          "lm_loss": 1.4252,
+          "kd_loss": null,
+          "val_rougeL_greedy": 23.8
+        },
+        {
+          "epoch": 5,
+          "train_seconds": 208.3,
+          "lm_loss": 1.1398,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.03
+        },
+        {
+          "epoch": 6,
+          "train_seconds": 208.6,
+          "lm_loss": 0.9122,
+          "kd_loss": null,
+          "val_rougeL_greedy": 23.62
+        },
+        {
+          "epoch": 7,
+          "train_seconds": 208.6,
+          "lm_loss": 0.7316,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.84
+        },
+        {
+          "epoch": 8,
+          "train_seconds": 208.5,
+          "lm_loss": 0.5811,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.66
+        },
+        {
+          "epoch": 9,
+          "train_seconds": 208.5,
+          "lm_loss": 0.457,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.8
+        },
+        {
+          "epoch": 10,
+          "train_seconds": 208.5,
+          "lm_loss": 0.3571,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.41
+        },
+        {
+          "epoch": 11,
+          "train_seconds": 208.4,
+          "lm_loss": 0.2827,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.84
+        },
+        {
+          "epoch": 12,
+          "train_seconds": 208.2,
+          "lm_loss": 0.2261,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.52
+        },
+        {
+          "epoch": 13,
+          "train_seconds": 208.1,
+          "lm_loss": 0.1845,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.7
+        },
+        {
+          "epoch": 14,
+          "train_seconds": 208.2,
+          "lm_loss": 0.1563,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.17
+        },
+        {
+          "epoch": 15,
+          "train_seconds": 208.4,
+          "lm_loss": 0.1338,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.45
+        },
+        {
+          "epoch": 16,
+          "train_seconds": 208.2,
+          "lm_loss": 0.1187,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.51
+        },
+        {
+          "epoch": 17,
+          "train_seconds": 208.4,
+          "lm_loss": 0.1076,
+          "kd_loss": null,
+          "val_rougeL_greedy": 27.06
+        },
+        {
+          "epoch": 18,
+          "train_seconds": 208.8,
+          "lm_loss": 0.1008,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.73
+        },
+        {
+          "epoch": 19,
+          "train_seconds": 208.5,
+          "lm_loss": 0.0969,
+          "kd_loss": null,
+          "val_rougeL_greedy": 27.02
+        },
+        {
+          "epoch": 20,
+          "train_seconds": 208.2,
+          "lm_loss": 0.0958,
+          "kd_loss": null,
+          "val_rougeL_greedy": 27.25
+        }
+      ],
+      "eval": {
+        "dolly_test": {
+          "rougeL_greedy": 25.6,
+          "rougeL_sampled": 23.71,
+          "rougeL_sampled_per_seed": [
+            23.71
+          ],
+          "n": 500,
+          "greedy_gen_seconds": 45.2
+        },
+        "selfinst": {
+          "rougeL_greedy": 11.26,
+          "rougeL_sampled": 10.07,
+          "rougeL_sampled_per_seed": [
+            10.07
+          ],
+          "n": 242,
+          "greedy_gen_seconds": 24.0
+        },
+        "entropy_dolly_test": {
+          "entropy_nats": 0.8705,
+          "top1_prob": 0.7514,
+          "tokens": 42990
+        }
+      }
+    },
+    "seqkd": {
+      "cost": {
+        "train_seconds": 4001.1,
+        "train_minutes": 66.69,
+        "peak_gpu_mem_gb": 6.88,
+        "tokens_seen": 31813380,
+        "tokens_per_second": 7951.1,
+        "micro_batch": 8,
+        "grad_accum": 4,
+        "epochs": 20,
+        "best_epoch": 13,
+        "best_val_rougeL": 26.82,
+        "kd_ratio": null,
+        "teacher_on_gpu": false,
+        "gpu": "Tesla T4",
+        "teacher_generation_seconds": 6757.3,
+        "total_seconds_incl_generation": 10758.4
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_seconds": 200.8,
+          "lm_loss": 2.9712,
+          "kd_loss": null,
+          "val_rougeL_greedy": 22.01
+        },
+        {
+          "epoch": 2,
+          "train_seconds": 200.8,
+          "lm_loss": 2.2702,
+          "kd_loss": null,
+          "val_rougeL_greedy": 23.17
+        },
+        {
+          "epoch": 3,
+          "train_seconds": 200.3,
+          "lm_loss": 1.7603,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.33
+        },
+        {
+          "epoch": 4,
+          "train_seconds": 200.5,
+          "lm_loss": 1.3881,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.16
+        },
+        {
+          "epoch": 5,
+          "train_seconds": 200.4,
+          "lm_loss": 1.0979,
+          "kd_loss": null,
+          "val_rougeL_greedy": 22.48
+        },
+        {
+          "epoch": 6,
+          "train_seconds": 200.0,
+          "lm_loss": 0.8626,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.47
+        },
+        {
+          "epoch": 7,
+          "train_seconds": 200.3,
+          "lm_loss": 0.6801,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.91
+        },
+        {
+          "epoch": 8,
+          "train_seconds": 200.4,
+          "lm_loss": 0.53,
+          "kd_loss": null,
+          "val_rougeL_greedy": 24.96
+        },
+        {
+          "epoch": 9,
+          "train_seconds": 200.3,
+          "lm_loss": 0.4067,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.83
+        },
+        {
+          "epoch": 10,
+          "train_seconds": 199.9,
+          "lm_loss": 0.3087,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.06
+        },
+        {
+          "epoch": 11,
+          "train_seconds": 200.3,
+          "lm_loss": 0.2346,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.31
+        },
+        {
+          "epoch": 12,
+          "train_seconds": 199.7,
+          "lm_loss": 0.1792,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.24
+        },
+        {
+          "epoch": 13,
+          "train_seconds": 199.6,
+          "lm_loss": 0.1389,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.82
+        },
+        {
+          "epoch": 14,
+          "train_seconds": 199.8,
+          "lm_loss": 0.1107,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.44
+        },
+        {
+          "epoch": 15,
+          "train_seconds": 199.4,
+          "lm_loss": 0.0912,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.41
+        },
+        {
+          "epoch": 16,
+          "train_seconds": 199.8,
+          "lm_loss": 0.0775,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.45
+        },
+        {
+          "epoch": 17,
+          "train_seconds": 199.5,
+          "lm_loss": 0.0678,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.81
+        },
+        {
+          "epoch": 18,
+          "train_seconds": 199.7,
+          "lm_loss": 0.0616,
+          "kd_loss": null,
+          "val_rougeL_greedy": 26.07
+        },
+        {
+          "epoch": 19,
+          "train_seconds": 199.7,
+          "lm_loss": 0.0583,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.96
+        },
+        {
+          "epoch": 20,
+          "train_seconds": 199.8,
+          "lm_loss": 0.0573,
+          "kd_loss": null,
+          "val_rougeL_greedy": 25.91
+        }
+      ],
+      "eval": {
+        "dolly_test": {
+          "rougeL_greedy": 25.16,
+          "rougeL_sampled": 23.81,
+          "rougeL_sampled_per_seed": [
+            23.81
+          ],
+          "n": 500,
+          "greedy_gen_seconds": 42.9
+        },
+        "selfinst": {
+          "rougeL_greedy": 11.34,
+          "rougeL_sampled": 10.92,
+          "rougeL_sampled_per_seed": [
+            10.92
+          ],
+          "n": 242,
+          "greedy_gen_seconds": 21.5
+        },
+        "entropy_dolly_test": {
+          "entropy_nats": 0.8989,
+          "top1_prob": 0.7411,
+          "tokens": 42990
+        }
+      }
+    }
+  }
+}
